@@ -1,0 +1,615 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montagu+Slab:opsz,wght@16..144,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: #ffe0cb;
+}
+.container {
+  background-color: white;
+  margin-left: 25px;
+  margin-right: 25px;
+  height: 465%;
+}
+.navigation {
+  display: flex;
+  justify-content: space-evenly;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+ul {
+  list-style: none;
+}
+.logo {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 30px;
+}
+.nav {
+  display: flex;
+  gap: 20px;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+}
+.nav a {
+  text-decoration: none;
+  color: black;
+}
+.nav a:hover {
+  color: #ff8537;
+}
+.nav a:active {
+  color: #ff8537;
+}
+.hamburger-logo {
+  display: none;
+}
+.btn {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 22px;
+  background-color: #ff8537;
+  border: none;
+  border-radius: 0.5rem;
+  width: 150px;
+}
+.btn:hover {
+  scale: 1.05;
+  color: white;
+}
+.btn-1 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 29px;
+  background-color: #ff8537;
+  border: none;
+  border-radius: 0.5rem;
+  width: 250px;
+  height: 70px;
+  margin-top: 20px;
+}
+.btn-1:hover {
+  scale: 1.05;
+  color: white;
+}
+.hero {
+  display: flex;
+  padding: 40px;
+  gap: 80px;
+  padding-left: 70px;
+}
+.hero .btn-1 {
+  margin-top: 40px;
+}
+.text-hero {
+  font-family: Montagu Slab;
+  font-weight: 400;
+  font-size: 60px;
+  max-width: 500px;
+}
+.text-hero1 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 25px;
+  max-width: 500px;
+}
+.item {
+  display: flex;
+  margin-top: 30px;
+}
+.items {
+  display: flex;
+  background-color: #522000;
+  align-items: center;
+  gap: 40px;
+  width: 1200px;
+  padding-left: 100px;
+}
+.item-1 {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 25px;
+  color: white;
+  padding: 20px;
+}
+.page {
+  margin-left: 230px;
+}
+.page-1 {
+  display: flex;
+  padding-top: 90px;
+  padding-right: 90px;
+}
+.page-1a {
+  padding-left: 100px;
+  padding-top: 50px;
+}
+.page-text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 30px;
+  max-width: 330px;
+}
+.page-text-a {
+  font-family: Montserrat;
+  font-weight: 700;
+  font-size: 25px;
+}
+.page-text-b {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 15px;
+  max-width: 250px;
+  padding-top: 20px;
+}
+.page-2 {
+  display: flex;
+  gap: 61px;
+}
+.page-2a {
+  padding-left: 110px;
+}
+.page-2a .page-text {
+  padding-top: 60px;
+  text-align: end;
+}
+.page-3 {
+  display: flex;
+}
+.page-3a {
+  padding-left: 100px;
+  padding-top: 90px;
+}
+.content {
+  height: 450px;
+  background: #d9d9d9;
+  margin-top: 80px;
+  width: 100%;
+}
+.content-item {
+  display: flex;
+  gap: 90px;
+  padding: 50px 50px 50px 250px;
+}
+.content-item p {
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 15px;
+}
+.content-item img {
+  margin-bottom: 10px;
+}
+h1 {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 35px;
+  text-align: center;
+  padding-top: 20px;
+}
+.content-item-1 {
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 25px;
+  padding-top: 30px;
+}
+.content-item-1a {
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: SemiBold;
+  font-size: 15px;
+  padding-bottom: 15px;
+}
+.content-text {
+  display: flex;
+  gap: 100px;
+  padding: 30px 50px 10px 200px;
+}
+.content-text-1 {
+  background-color: #d9d9d9;
+  border-radius: 0.5rem;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 15px;
+  width: 40%;
+}
+.content-text-1 p {
+  max-width: 350px;
+}
+.content-text-2 {
+  background-color: #d9d9d9;
+  border-radius: 0.5rem;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 15px;
+  width: 40%;
+  padding: 15px;
+}
+.footer {
+  height: 300px;
+}
+.footer p {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 30px;
+  padding-top: 20px;
+  padding-left: 30px;
+}
+.footer-btn {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 15px;
+  background-color: #ff8537;
+  border: none;
+  border-radius: 0.5rem;
+  width: 100px;
+  height: 40px;
+  margin-top: 20px;
+  margin-left: 1160px;
+}
+.footer-btn:hover {
+  scale: 1.05;
+  color: white;
+}
+hr {
+  width: 90%;
+  margin-left: 50px;
+  margin-top: 5px;
+}
+.footer-text {
+  display: flex;
+  gap: 700px;
+}
+.footer-text p {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 20px;
+}
+.footer-text img {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+@media (max-width: 600px) {
+  .container {
+    height: 650%;
+  }
+  .nav {
+    display: none;
+  }
+  .btn {
+    display: none;
+  }
+  .navigation {
+    display: flex;
+  }
+  .logo {
+    font-size: 15px;
+  }
+  .hamburger-logo {
+    display: flex;
+  }
+  .hero {
+    display: flex;
+    flex-direction: column;
+    padding-left: 30px;
+  }
+  .text-hero {
+    font-size: 30px;
+  }
+  .text-hero1 {
+    font-size: 17px;
+    padding-top: 10px;
+    line-height: 30px;
+  }
+  .btn-1 {
+    font-size: 20px;
+    width: 150px;
+    height: 70px;
+  }
+  .hero img {
+    height: 250px;
+    width: 270px;
+  }
+  .item {
+    margin-top: 10px;
+  }
+  .item img {
+    height: 70px;
+    width: 70px;
+  }
+  .items {
+    gap: 1px;
+    width: 250px;
+    padding-left: 2px;
+  }
+  .item-1 {
+    font-size: 12px;
+    color: white;
+    padding: 10px;
+  }
+  .page {
+    margin-left: 20px;
+  }
+  .page-1 {
+    display: flex;
+    flex-direction: column;
+  }
+  .page-1 img {
+    height: 250px;
+    width: 290px;
+  }
+  .page-1a {
+    padding-left: 20px;
+    padding-top: 20px;
+  }
+  .page-2 {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .page-2 img {
+    height: 250px;
+    width: 290px;
+    margin-top: 30px;
+  }
+  .page-2a {
+    padding-left: 40px;
+  }
+  .page-2a {
+    padding-left: 10px;
+  }
+  .page-2a .page-text {
+    padding-top: 2px;
+    text-align: justify;
+  }
+  .page-3 {
+    display: flex;
+    flex-direction: column;
+  }
+  .page-3 img {
+    height: 250px;
+    width: 290px;
+    margin-top: 30px;
+  }
+  .page-3a {
+    padding-left: 10px;
+    padding-top: 20px;
+  }
+  h1 {
+    font-size: 30px;
+    padding-top: 20px;
+  }
+  .content {
+    height: 800px;
+  }
+  .content-item {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 30px 50px 50px 50px;
+  }
+  .content-item-1 {
+    font-size: 20px;
+  }
+  .content-item-1a {
+    font-size: 12.5px;
+  }
+  .content-text {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 50px 10px 40px;
+  }
+  .content-text-1 {
+    font-size: 15px;
+    padding: 15px;
+    width: 100%;
+  }
+  .content-text-1 p {
+    max-width: 90%;
+  }
+  .content-text-2 {
+    font-size: 15px;
+    padding: 15px;
+    width: 100%;
+  }
+  .footer {
+    height: 150px;
+  }
+  .footer p {
+    font-size: 15px;
+    padding-top: 20px;
+    padding-left: 25px;
+  }
+  .footer-btn {
+    font-size: 10px;
+    width: 80px;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 270px;
+  }
+  hr {
+    width: 90%;
+    margin-left: 20px;
+    margin-top: 5px;
+  }
+  .footer-text {
+    display: flex;
+    gap: 40px;
+  }
+  .footer-text p {
+    font-size: 13px;
+  }
+  .footer-text img {
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 15px;
+  }
+}
+@media (min-width: 600px) and (max-width: 1024px) {
+  .container {
+    height: 240%;
+  }
+  .logo {
+    font-size: 20px;
+    padding-top: 10px;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 15px;
+    padding-top: 10px;
+  }
+  .btn {
+    font-size: 15px;
+    width: 100px;
+    margin-top: 10px;
+  }
+  .hero {
+    gap: 50px;
+    padding-left: 30px;
+  }
+  .hero img {
+    height: 300px;
+    width: 100%;
+  }
+  .hero .btn-1 {
+    margin-top: 40px;
+  }
+  .text-hero {
+    font-size: 30px;
+    max-width: 600px;
+  }
+  .text-hero1 {
+    font-size: 20px;
+    max-width: 500px;
+    padding-top: 10px;
+    line-height: 30px;
+  }
+  .hero .btn-1 {
+    font-size: 20px;
+    width: 180px;
+    height: 50px;
+    margin-top: 15px;
+  }
+  .item img {
+    height: 130px;
+  }
+  .items {
+    gap: 10px;
+    width: 530px;
+    padding-left: 7px;
+  }
+  .item-1 {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+    padding: 20px;
+  }
+  .page {
+    margin-left: 23px;
+  }
+  .page img {
+    height: 300px;
+  }
+  .page .btn-1 {
+    font-size: 20px;
+    width: 150px;
+    height: 50px;
+    margin-top: 15px;
+  }
+  .page-text {
+    font-size: 30px;
+    max-width: 330px;
+  }
+  .page-text-a {
+    font-size: 25px;
+  }
+  .page-text-b {
+    font-size: 15px;
+    max-width: 250px;
+    padding-top: 20px;
+  }
+  .page-1 {
+    display: flex;
+    padding-top: 50px;
+  }
+  .page-1 img {
+    margin-left: 25px;
+  }
+  .page-1a {
+    padding-left: 60px;
+    padding-top: 20px;
+  }
+  .page-2a {
+    padding-left: 30px;
+  }
+  .page-3 img {
+    margin-left: 25px;
+  }
+  .page-3a {
+    padding-left: 50px;
+    padding-top: 50px;
+  }
+  .content-item {
+    display: flex;
+    gap: 30px;
+    padding: 50px 50px 50px 40px;
+  }
+  .content-item img {
+    height: 150px;
+  }
+  h1 {
+    padding-top: 50px;
+    padding-bottom: 20px;
+  }
+  .content-text {
+    display: flex;
+    gap: 70px;
+    padding: 30px 40px 10px 70px;
+  }
+  .footer {
+    height: 200px;
+  }
+  .footer p {
+    font-size: 15px;
+    padding-top: 20px;
+    padding-left: 25px;
+  }
+  .footer-btn {
+    width: 100px;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 610px;
+  }
+  hr {
+    width: 90%;
+    margin-left: 20px;
+    margin-top: 5px;
+  }
+  .footer-text {
+    display: flex;
+    gap: 420px;
+  }
+  .footer-text p {
+    font-size: 13px;
+  }
+  .footer-text img {
+    margin-top: 20px;
+    margin-left: 20px;
+    height: 15px;
+  }
+}
+
