@@ -8,24 +8,25 @@
 body {
   height: 100vh;
   width: 100%;
-  background-color: #ffe0cb;
+  background-color: #ffffff;
 }
 main {
-  max-width: 1440px;
-  margin: 0 auto;
   width: 100%;
 }
 .container {
   background-color: white;
-  margin-left: 25px;
-  margin-right: 25px;
-  height: 450%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-left: 25px solid #ffe0cb;
 }
 .navigation {
   display: flex;
-  justify-content: space-evenly;
-  padding-top: 30px;
-  padding-bottom: 30px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 25px;
+  width: 100%;
 }
 ul {
   list-style: none;
@@ -41,6 +42,9 @@ ul {
   font-family: Inter;
   font-weight: 500;
   font-size: 20px;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
 }
 .nav a {
   text-decoration: none;
@@ -63,10 +67,13 @@ ul {
   border: none;
   border-radius: 0.5rem;
   width: 150px;
+  height: 45px;
+  color: white;
+  cursor: pointer;
 }
 .btn:hover {
   scale: 1.05;
-  color: white;
+  background-color: #e6732a;
 }
 .btn-1 {
   font-family: Montserrat;
@@ -85,12 +92,16 @@ ul {
 }
 .hero {
   display: flex;
-  padding: 40px;
+  padding: 40px 25px;
   gap: 80px;
-  padding-left: 70px;
+  align-items: center;
+  width: 100%;
 }
 .hero .btn-1 {
   margin-top: 40px;
+}
+.hero > div {
+  flex: 1;
 }
 .text-hero {
   font-family: Montagu Slab;
@@ -104,17 +115,24 @@ ul {
   font-size: 25px;
   max-width: 500px;
 }
+.hero img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
 .item {
   display: flex;
   margin-top: 30px;
+  align-items: center;
 }
 .items {
   display: flex;
   background-color: #522000;
   align-items: center;
   gap: 40px;
-  width: 1200px;
-  padding-left: 100px;
+  flex: 1;
+  padding: 20px 100px;
+  justify-content: space-around;
 }
 .item-1 {
   font-family: Montserrat;
@@ -124,16 +142,20 @@ ul {
   padding: 20px;
 }
 .page {
-  margin-left: 230px;
+  width: 100%;
+  padding-left: 25px;
+  padding-right: 25px;
 }
 .page-1 {
   display: flex;
   padding-top: 90px;
-  padding-right: 90px;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
 }
 .page-1a {
-  padding-left: 100px;
   padding-top: 50px;
+  flex: 1;
 }
 .page-text {
   font-family: Montserrat;
@@ -156,9 +178,12 @@ ul {
 .page-2 {
   display: flex;
   gap: 61px;
+  width: 100%;
+  align-items: center;
 }
 .page-2a {
-  padding-left: 110px;
+  padding-right: 40px;
+  flex: 1;
 }
 .page-2a .page-text {
   padding-top: 60px;
@@ -166,21 +191,30 @@ ul {
 }
 .page-3 {
   display: flex;
+  width: 100%;
+  align-items: center;
 }
 .page-3a {
-  padding-left: 100px;
+  padding-left: 40px;
   padding-top: 90px;
+  flex: 1;
+}
+.page img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 .content {
-  height: 450px;
+  min-height: 450px;
   background: #d9d9d9;
-  margin-top: 80px;
+  margin-top: 40px;
   width: 100%;
 }
 .content-item {
   display: flex;
   gap: 90px;
-  padding: 50px 50px 50px 250px;
+  padding: 50px;
+  justify-content: center;
 }
 .content-item p {
   text-align: center;
@@ -197,6 +231,11 @@ h1 {
   font-size: 35px;
   text-align: center;
   padding-top: 20px;
+}
+.content-1 {
+  width: 100%;
+  padding: 50px 25px;
+  margin-top: 40px;
 }
 .content-item-1 {
   text-align: center;
@@ -217,7 +256,8 @@ h1 {
 .content-text {
   display: flex;
   gap: 100px;
-  padding: 30px 50px 10px 200px;
+  padding: 30px 50px 10px 50px;
+  justify-content: center;
 }
 .content-text-1 {
   background-color: #d9d9d9;
@@ -242,14 +282,22 @@ h1 {
 }
 .footer {
   height: 300px;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  padding-left: 25px;
+  padding-right: 25px;
+  display: flex;
+  flex-direction: column;
+  border-left: 25px solid #ffe0cb;
+  background-color: white;
 }
-.footer p {
+.footer > p {
   font-family: Montserrat;
   font-weight: 600;
   font-style: SemiBold;
   font-size: 30px;
   padding-top: 20px;
-  padding-left: 30px;
 }
 .footer-btn {
   font-family: Montserrat;
@@ -261,20 +309,21 @@ h1 {
   width: 100px;
   height: 40px;
   margin-top: 20px;
-  margin-left: 1160px;
+  align-self: flex-end;
 }
 .footer-btn:hover {
   scale: 1.05;
   color: white;
 }
 hr {
-  width: 90%;
-  margin-left: 50px;
-  margin-top: 5px;
+  width: 100%;
+  margin: 5px 0;
 }
 .footer-text {
   display: flex;
-  gap: 700px;
+  justify-content: space-between;
+  padding: 0;
+  margin-top: 20px;
 }
 .footer-text p {
   font-family: Montserrat;
