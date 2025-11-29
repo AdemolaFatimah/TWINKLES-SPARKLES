@@ -10,11 +10,16 @@ body {
   width: 100%;
   background-color: #ffe0cb;
 }
+main {
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+}
 .container {
   background-color: white;
   margin-left: 25px;
   margin-right: 25px;
-  height: 465%;
+  height: 450%;
 }
 .navigation {
   display: flex;
@@ -612,4 +617,3 @@ hr {
     height: 15px;
   }
 }
-
